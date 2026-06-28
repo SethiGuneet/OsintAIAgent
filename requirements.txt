@@ -1,0 +1,4 @@
+langchain
+langchain_ollama
+censys-platform
+python-dotenv
